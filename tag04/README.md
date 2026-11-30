@@ -10,9 +10,9 @@ Die [Figma-Datei](https://www.figma.com/design/25SGMXpfCHxXm0E26EeVA5/Untitled) 
 
 ## US 01 – Passende Autos finden
 
-**Story:** Als Käufer möchte ich Marke, Modell und einen Höchstpreis filtern, damit ich passende Autos innerhalb meines Budgets finde.
+**Story:** Als Lukas, der sein erstes Auto sucht und unterwegs auf dem Handy stöbert, möchte ich Angebote nach Marke, Modell und einem Höchstpreis filtern, damit ich schnell Fahrzeuge innerhalb meines Budgets von CHF 12'000 finde und gezielt ansehen kann.
 
-**Persona und Kontext:** Lukas sucht sein erstes Auto. In einer Pause möchte er auf dem Handy Angebote bis CHF 12'000 eingrenzen und die wichtigsten Informationen schnell erkennen.
+**Persona und Kontext:** Lukas sucht sein erstes Auto. Während einer Zugfahrt hat er nur wenig Zeit. Er kennt sich mit Autos wenig aus und möchte nicht jedes Inserat einzeln öffnen, um den Preis zu prüfen.
 
 **Auslöser:** Lukas öffnet die Fahrzeugsuche, um ein geeignetes Inserat zu finden.
 
@@ -20,17 +20,17 @@ Die [Figma-Datei](https://www.figma.com/design/25SGMXpfCHxXm0E26EeVA5/Untitled) 
 
 **Ablauf:**
 
-1. Lukas öffnet die Fahrzeugsuche.
-2. Er wählt optional eine Marke und ein dazugehöriges Modell.
-3. Er gibt CHF 12'000 als Höchstpreis ein und wendet die Filter an.
-4. Die Website zeigt passende Inserate und die aktiven Filter.
-5. Lukas prüft Preis, Modell, Erstzulassung und Kilometerstand und öffnet ein Inserat für weitere Details.
+1. Lukas öffnet die Fahrzeugsuche auf seinem Handy.
+2. Er gibt CHF 12'000 als Höchstpreis ein. Optional wählt er eine Marke und ein dazugehöriges Modell.
+3. Er wendet die Filter an und sieht passende Inserate sowie seine aktiven Filter.
+4. Er vergleicht Preis, Modell, Erstzulassung und Kilometerstand und öffnet ein vielversprechendes Inserat.
+5. Falls keine Treffer erscheinen, entfernt oder lockert er einen Filter und sucht erneut.
 
 **Akzeptanzkriterien:**
 
 - Marke, Modell und Höchstpreis können einzeln oder kombiniert gewählt werden.
 - Das Modellangebot passt zur gewählten Marke; beim Markenwechsel wird ein ungültiges Modell zurückgesetzt.
-- Nach Anwenden erscheinen nur Inserate, die alle gesetzten Filter erfüllen; CHF 12'000 ist eingeschlossen.
+- Nach Anwenden erscheinen nur Inserate, die alle gesetzten Filter erfüllen. Ein Auto für genau CHF 12'000 erscheint; eines für CHF 12'001 nicht.
 - Jedes Ergebnis zeigt Modell, Preis, Erstzulassung und Kilometerstand, sofern angegeben; fehlende Angaben sind erkennbar.
 - Aktive Filter lassen sich einzeln entfernen oder vollständig zurücksetzen.
 - Bei null Treffern erscheint eine verständliche Meldung mit der Möglichkeit, Filter anzupassen.
