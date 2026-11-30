@@ -16,25 +16,6 @@ Wir machen nur die Website (keine App). Drin ist:
 Nicht drin: Bezahlung über die Plattform, Finanzierung, Versicherung.
 
 ## Personas
-
-### Lukas Meier (Käufer)
-
-- 24 Jahre, Elektroniker, wohnt in Winterthur
-- Sucht sein erstes eigenes Auto, Budget ca. 12'000 CHF
-- Kennt sich mit Autos nicht so gut aus
-- Sucht meistens am Handy, in der Pause oder im Zug
-- **Ziel:** Ein zuverlässiges Auto finden, ohne über den Tisch gezogen zu werden
-- **Frust:** Zu viele Inserate, die gleich aussehen. Weiss nicht, ob ein Preis fair ist.
-
-### Sandra Keller (Verkäuferin)
-
-- 47 Jahre, Lehrerin, wohnt in Uster
-- Will ihren alten Familienwagen verkaufen, weil die Kinder ausgezogen sind
-- Hat noch nie ein Auto privat verkauft
-- Benutzt eher den Laptop
-- **Ziel:** Das Auto schnell und zu einem fairen Preis verkaufen
-- **Frust:** Weiss nicht, welchen Preis sie verlangen soll. Hat Angst vor Betrügern.
-
 ## User Stories
 
 | Nr. | User Story |
