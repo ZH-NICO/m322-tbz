@@ -1,6 +1,6 @@
 # Tag 4 – Personas und User Stories
 
-Die [Figma-Datei](https://www.figma.com/design/25SGMXpfCHxXm0E26EeVA5/Untitled) enthält die überarbeiteten Personas und die User Stories. Die Personas sind Annahmen und sollen durch Interviews überprüft werden. Marco ist ein interner Stakeholder; Lukas und Sandra stehen für die Nutzenden der Plattform.
+Die [Figma-Datei](https://www.figma.com/design/25SGMXpfCHxXm0E26EeVA5/Untitled) enthält die überarbeiteten Personas, [Lukas' User Story](https://www.figma.com/design/25SGMXpfCHxXm0E26EeVA5/Untitled?node-id=33-2) und das fiktive Interview. Die Personas sind Annahmen und sollen durch Interviews überprüft werden. Marco ist ein interner Stakeholder; Lukas und Sandra stehen für die Nutzenden der Plattform.
 
 ## Personas
 
