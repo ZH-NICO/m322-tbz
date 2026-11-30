@@ -45,7 +45,7 @@ Die [Figma-Datei](https://www.figma.com/design/25SGMXpfCHxXm0E26EeVA5/Untitled) 
 
 **Hinweis:** Dieses Interview und alle Antworten sind erfunden. Es handelt sich nicht um eine durchgeführte Befragung; die Erkenntnisse sind Hypothesen für ein späteres echtes Interview.
 
-**Person:** Nils aus Bachenbülach. Für den bisherigen Entwurf wurden ein Alter von 23 Jahren, der Beruf Mediamatiker und ein Budget von höchstens CHF 12'000 angenommen. Er sucht sein erstes Auto, nutzt meist sein Smartphone und kennt sich wenig mit Gebrauchtwagen aus. Diese Angaben und die Antworten müssen anhand des tatsächlichen Interviews überprüft werden.
+**Person:** Nils aus Bachenbülach. Für den bisherigen Entwurf wurden ein Alter von 23 Jahren und ein Budget von höchstens CHF 12'000 angenommen. Er sucht sein erstes Auto, nutzt meist sein Smartphone und kennt sich wenig mit Gebrauchtwagen aus. Diese Angaben und die Antworten müssen anhand des tatsächlichen Interviews überprüft werden.
 
 **Ziel:** Verstehen, wie eine Person aus Lukas’ Zielgruppe sucht, welche Informationen fehlen und was Vertrauen schafft.
 
