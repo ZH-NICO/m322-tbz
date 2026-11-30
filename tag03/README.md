@@ -16,6 +16,11 @@ Wir machen nur die Website (keine App). Drin ist:
 Nicht drin: Bezahlung über die Plattform, Finanzierung, Versicherung.
 
 ## Personas
+
+[Personas in Figma](https://www.figma.com/design/25SGMXpfCHxXm0E26EeVA5/Untitled?node-id=13-5)
+
+![Personas](img/personas.png)
+
 ## User Stories
 
 | Nr. | User Story |
