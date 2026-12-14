@@ -20,8 +20,8 @@ Unser Projekt ist eine Website, auf der man Autos kaufen und verkaufen kann (äh
 |---|---|---|---|
 | 3 | 23.11.2026 | Analyse, Personas, User Stories | [tag03](tag03/) |
 | 4 | 30.11.2026 | User Journeys, User Interviews | [tag04](tag04/) |
-| 5 | 07.12.2026 | Abgabe Interview, LoFi Prototyp (Wireframes), Design System | |
-| 6 | 14.12.2026 | LoFi und HiFi Prototyp | |
+| 5 | 07.12.2026 | Abgabe Interview, LoFi Prototyp (Wireframes), Design System | [tag05](tag05/) |
+| 6 | 14.12.2026 | LoFi und HiFi Prototyp | [tag06](tag06/) |
 | 7 | 04.01.2027 | HiFi Prototyp (klickbar), Testing | |
 | 8 | 11.01.2027 | HiFi Prototyp (klickbar), Testing | |
 | 9 | 18.01.2027 | Testing, Barrierefreiheit | |
